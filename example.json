@@ -1,0 +1,44 @@
+{
+  "schedules": [
+    {
+      "name": "synthetic",
+      "charges": [
+        {
+          "label": "broker",
+          "mode": "bps",
+          "rate": 5,
+          "minimum": "0.5"
+        },
+        {
+          "label": "venue",
+          "mode": "per_unit",
+          "rate": "0.01"
+        },
+        {
+          "label": "sell levy",
+          "mode": "bps",
+          "rate": 2,
+          "side": "SELL"
+        }
+      ]
+    }
+  ],
+  "fills": [
+    {
+      "id": "A",
+      "currency": "USD",
+      "schedule": "synthetic",
+      "side": "BUY",
+      "quantity": 20,
+      "price": 50
+    },
+    {
+      "id": "B",
+      "currency": "USD",
+      "schedule": "synthetic",
+      "side": "SELL",
+      "quantity": 20,
+      "price": 52
+    }
+  ]
+}
